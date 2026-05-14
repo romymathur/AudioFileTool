@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.layout.HBox?>
+
+<HBox fx:id="hboxFirstRow" maxWidth="1.7976931348623157E308" prefHeight="30.0" spacing="5.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <Button fx:id="btnSaveAudio" mnemonicParsing="false" onAction="#btnSaveAudioClicked" prefWidth="250.0" text="Save as " />
+      <ChoiceBox fx:id="choiceExisting" prefWidth="150.0" />
+      <Button fx:id="btnRename" mnemonicParsing="false" onAction="#btnRenameClicked" text="Rename" />
+   </children>
+</HBox>
